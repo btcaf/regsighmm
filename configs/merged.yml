@@ -12,7 +12,7 @@ n_restarts_full: 20
 seed: 1000
 
 train:
-  n_iterations: 100
+  n_iterations: 8000
   tol_per_obs: 3.0e-7
   patience: 500
 
