@@ -1,0 +1,20 @@
+mode: patient
+
+data_file: ../data/mutations/ICGC-BRCA-EU.RELEASE_22_mutations.tsv
+signature_file: ../data/signatures/COSMIC_v2_SBS_GRCh37.txt
+signature_ids: [Signature_1, Signature_2, Signature_3, Signature_5, Signature_6, Signature_8, Signature_13, Signature_17, Signature_18, Signature_20, Signature_26, Signature_30]
+patients: all
+exclude_chromosomes: [Y]
+
+n_regions: [4, 3, 2, 1]
+n_restarts: 20
+n_restarts_full: 20
+seed: 1000
+
+train:
+  n_iterations: 8000
+  tol_per_obs: 3.0e-7
+  patience: 500
+
+n_workers: 40
+output_dir: ../outputs/patient
